@@ -1,6 +1,6 @@
 # Báo cáo Day 25 — SRE cho dịch vụ LLM
 
-**Họ tên** Ngo Duy Khanh · **MSSV** 2A202603870
+**Họ tên** Ngô Duy Khánh · **MSSV** 2A202603870
 
 **Máy đo** Intel Core i7-13620H, 10 lõi vật lý và 16 luồng, Windows 11 Home Single Language build 26300, Python 3.14.7.
 
@@ -98,4 +98,4 @@ Replay tiêm lỗi tổng hợp, nên chưa thể nhận diện nguyên nhân pr
 
 ## Ghi chú dùng AI
 
-Codex hỗ trợ triển khai policy, chọn cấu hình thử nghiệm, chạy harness và soạn báo cáo từ các tệp kết quả trên máy đo. Các kiểm tra đã thực hiện gồm chạy lại toàn bộ bằng lab.py, đối chiếu p95 với request log, kiểm tra các hook bằng đồng hồ mô phỏng và thử đồng thời, rồi chạy labkit để kiểm tra checksum và dấu vân tay của kết quả. Tên và MSSV lấy từ tên repo.
+Codex hỗ trợ triển khai policy, chọn cấu hình thử nghiệm, chạy harness và soạn báo cáo từ các tệp kết quả trên máy đo. Các kiểm tra đã thực hiện gồm chạy lại toàn bộ bằng lab.py, đối chiếu p95 với request log, kiểm tra các hook bằng đồng hồ mô phỏng và thử đồng thời, rồi chạy labkit để kiểm tra checksum và dấu vân tay của kết quả. Họ tên và MSSV được sinh viên xác nhận.
